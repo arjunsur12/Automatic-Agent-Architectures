@@ -1,0 +1,21 @@
+{
+  "todo_fixme": [
+    {"file": "src/api/handlers.py", "function": "get_user", "text": "TODO: add caching for frequently-accessed users"},
+    {"file": "src/api/handlers.py", "function": "update_user", "text": "FIXME: race condition between read and write"},
+    {"file": "src/api/__init__.py", "function": "<module-level>", "text": "TODO: export handle_complex_request once it's stable"},
+    {"file": "src/db/models.py", "function": "save", "text": "FIXME: this should use a transaction"},
+    {"file": "src/workers/jobs.py", "function": "send_email", "text": "TODO: switch from SMTP to the new transactional email provider"},
+    {"file": "src/workers/jobs.py", "function": "process_image", "text": "FIXME: this leaks memory when called in a loop"},
+    {"file": "src/workers/jobs.py", "function": "run_nightly_aggregation", "text": "FIXME: this whole function should be a stored procedure"}
+  ],
+  "long_functions": [
+    {"file": "src/api/handlers.py", "function": "handle_complex_request"},
+    {"file": "src/db/models.py", "function": "migrate_v1_to_v2"}
+  ],
+  "missing_docstrings": [
+    "src/api/__init__.py",
+    "src/workers/__init__.py",
+    "src/workers/jobs.py",
+    "src/utils/__init__.py"
+  ]
+}

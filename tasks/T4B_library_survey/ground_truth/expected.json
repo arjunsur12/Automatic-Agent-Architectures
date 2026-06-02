@@ -1,0 +1,19 @@
+{
+  "unused_imports": ["pandas", "yaml"],
+  "exported_never_called": [
+    "src/payments.process_refund",
+    "src/payments.estimate_fee",
+    "src/api.helper_never_called",
+    "src/analytics.summarize",
+    "src/analytics.filter_outliers",
+    "src/utils.format_currency",
+    "src/utils.used_helper"
+  ],
+  "complexity_top5_in_order": [
+    "src/payments.py",
+    "src/api.py",
+    "src/analytics.py",
+    "src/utils.py"
+  ],
+  "complexity_notes": "Only 4 files exist; report all 4 in order. Payments has many if/elif chains; api has multiple if checks; analytics has 'if not events', 'if amounts', 'for', etc; utils has none."
+}
